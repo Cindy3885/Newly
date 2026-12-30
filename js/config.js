@@ -1,11 +1,8 @@
-// ─────────────────────────────────────────────────────────────────────────────
-// Newly settings
-// ─────────────────────────────────────────────────────────────────────────────
+
 export const config = {
   appName: "Newly",
   version: "1.0.0",
 
-  // 1) Firebase
   firebase: {
     apiKey: "AIzaSyAFq7OLlhVA7sZ8v93lPFzcyRiEZvA_rlM",
     authDomain: "newly-115e2.firebaseapp.com",
@@ -13,19 +10,16 @@ export const config = {
     appId: "1:148002065099:web:c6d48288a6d218535da94e",
   },
 
-  // 2) EmailJS
   emailjs: {
     serviceId: "service_0i9ita4",
     templateId: "template_z2icysd",
     publicKey: "XVGaV9gJ0ceQ-ICYo",
   },
 
-  // 3) Virtual Doula AI (optional)
   doula: {
-    endpoint: "",
+    endpoint: "https://newly-vicky-ai.cindy-swig26.workers.dev",
   },
 
-  // 4) Donations (optional)
   donate: {
     url: "",
   },
