@@ -1,44 +1,42 @@
+
 // ─────────────────────────────────────────────────────────────────────────────
-// Newly settings. Fill in the two blocks below once (see SETUP.md), then deploy.
-// These values are NOT secrets: Firebase web keys and the EmailJS public key are
-// designed to be in the browser. Your data is protected by firestore.rules and by
-// the "authorised domains" lists in Firebase and EmailJS.
+// Newly settings. Fill in the EmailJS block below once (see SETUP.md).
+// Firebase web configuration is designed to be public in browser applications.
 // ─────────────────────────────────────────────────────────────────────────────
 export const config = {
   appName: "Newly",
   version: "1.0.0",
 
-  // 1) Firebase (free Spark plan, no credit card): accounts, password reset, storage.
+  // 1) Firebase: accounts, password reset and Firestore.
   firebase: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    appId: "",
+    apiKey: "AIzaSyAFq7OLlhVA7sZ8v93lPFzcyRiEZvA_rlM",
+    authDomain: "newly-115e2.firebaseapp.com",
+    projectId: "newly-115e2",
+    appId: "1:148002065099:web:c6d48288a6d218535da94e",
   },
 
-  // 2) EmailJS (free plan, no credit card): emails YOU when someone registers.
+  // 2) EmailJS: registration notifications to the app owner.
   emailjs: {
     serviceId: "",
     templateId: "",
     publicKey: "",
   },
 
-  // 3) Virtual Doula AI (optional, free): the address of your Cloudflare Worker (see worker/README.md).
-  //    Leave empty and the Virtual Doula answers from Newly's built-in library instead.
+  // 3) Virtual Doula AI (optional): Cloudflare Worker address.
   doula: {
     endpoint: "",
   },
 
-  // 4) Donations (optional). Paste a link to your donation page (for example PayFast, PayPal.me,
-  //    Buy Me a Coffee or your own page). While this is empty the Donate buttons open WhatsApp to you instead.
+  // 4) Donations (optional).
   donate: {
     url: "",
   },
 
   owner: {
     name: "Cindy Swigelaar",
-    website: "https://sites.google.com/view/cindy-swigelaar/", phoneDisplay: "+27 66 230 9214",
-    whatsapp: "27662309214", // international format, digits only
+    website: "https://sites.google.com/view/cindy-swigelaar/",
+    phoneDisplay: "+27 66 230 9214",
+    whatsapp: "27662309214",
     year: 2026,
   },
 
@@ -46,5 +44,12 @@ export const config = {
   termsVersion: "2026-12-28",
 };
 
-export const firebaseConfigured = () => Boolean(config.firebase.apiKey && config.firebase.projectId);
-export const emailConfigured = () => Boolean(config.emailjs.serviceId && config.emailjs.templateId && config.emailjs.publicKey);
+export const firebaseConfigured = () =>
+  Boolean(config.firebase.apiKey && config.firebase.projectId);
+
+export const emailConfigured = () =>
+  Boolean(
+    config.emailjs.serviceId &&
+    config.emailjs.templateId &&
+    config.emailjs.publicKey
+  );
