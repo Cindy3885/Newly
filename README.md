@@ -23,7 +23,9 @@ Newly aims to make the journey into parenthood more informed, organised and supp
 
 The following screenshots showcase the Newly application and its interface.
 
-### Screenshot 1
+### Screenshot 1 
+![Newly Application Screenshot](N0.png)
+
 ![Newly Application Screenshot 1](N1.png)
 
 ### Screenshot 2
