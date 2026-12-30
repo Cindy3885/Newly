@@ -11,6 +11,7 @@ export function donateCard(why = "") {
   return html`<section class="card donate"><h2>Help keep Newly free</h2>
     ${why ? html`<p>${why}</p>` : ""}
     <p>Newly is built and run by one independent developer and is free for every parent. The Virtual Doula uses a free daily AI allowance, so it has limits. Donations let me move to a paid plan so the limits go away, and keep Newly free for everyone.</p>
+    <p>${config.donate?.url ? "" : "Tap the button to message me on WhatsApp and I will reply with the ways you can donate."}</p>
     <p>${donateButton()}</p><p class="muted small">Donations are voluntary and do not buy any medical service or advice. Thank you for supporting independent software.</p></section>`;
 }
 
