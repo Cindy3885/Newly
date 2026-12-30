@@ -1,13 +1,11 @@
-
 // ─────────────────────────────────────────────────────────────────────────────
-// Newly settings. Fill in the EmailJS block below once (see SETUP.md).
-// Firebase web configuration is designed to be public in browser applications.
+// Newly settings
 // ─────────────────────────────────────────────────────────────────────────────
 export const config = {
   appName: "Newly",
   version: "1.0.0",
 
-  // 1) Firebase: accounts, password reset and Firestore.
+  // 1) Firebase
   firebase: {
     apiKey: "AIzaSyAFq7OLlhVA7sZ8v93lPFzcyRiEZvA_rlM",
     authDomain: "newly-115e2.firebaseapp.com",
@@ -15,19 +13,19 @@ export const config = {
     appId: "1:148002065099:web:c6d48288a6d218535da94e",
   },
 
-  // 2) EmailJS: registration notifications to the app owner.
+  // 2) EmailJS
   emailjs: {
-    serviceId: "",
-    templateId: "",
-    publicKey: "",
+    serviceId: "service_0i9ita4",
+    templateId: "template_z2icysd",
+    publicKey: "XVGaV9gJ0ceQ-ICYo",
   },
 
-  // 3) Virtual Doula AI (optional): Cloudflare Worker address.
+  // 3) Virtual Doula AI (optional)
   doula: {
     endpoint: "",
   },
 
-  // 4) Donations (optional).
+  // 4) Donations (optional)
   donate: {
     url: "",
   },
