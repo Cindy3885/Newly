@@ -1,0 +1,15 @@
+name = "newly-doula"
+main = "doula-worker.js"
+compatibility_date = "2026-01-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+# Your Firebase project id (same as projectId in js/config.js)
+FIREBASE_PROJECT_ID = "REPLACE-WITH-YOUR-FIREBASE-PROJECT-ID"
+# Addresses of your live site, comma separated, no trailing slash. For example: https://cindy3885.github.io
+ALLOWED_ORIGINS = "https://REPLACE-WITH-YOUR-SITE"
+MAX_PER_HOUR = "20"
+# If the AI stops answering, pick another text model from the Workers AI catalogue and put its name here.
+MODEL = "@cf/meta/llama-3.1-8b-instruct"
